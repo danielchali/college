@@ -1,128 +1,32 @@
-# MCSCN Nursing College
+# MCSCN Nursing College Website
 
-Build a html only landing page for Michael chilufya sata College of nursing 
+A static landing page for Michael Chilufya Sata College of Nursing and Midwifery in Mpika, Zambia.
 
-mcscn-cmis/
+## Stack
 
-│
+The delivered website is intentionally framework-free:
 
-├── app/
+- `index.html` — page structure and content
+- `styles.css` — responsive visual system
+- `script.js` — mobile navigation and small progressive enhancements
+- `assets/` — supplied college seal and selected college-page imagery
 
-│   ├── (public)/
+There is no runtime server or build step required to serve the website.
 
-│   │   ├── page.tsx
+## Local preview
 
-│   │   ├── admissions/
-
-│   │   └── programmes/
-
-│   │
-
-│   ├── (auth)/
-
-│   │   ├── login/
-
-│   │   └── register/
-
-│   │
-
-│   ├── applicant/
-
-│   │   ├── dashboard/
-
-│   │   ├── apply/
-
-│   │   ├── applications/
-
-│   │   └── documents/
-
-│   │
-
-│   ├── admin/
-
-│   │   ├── dashboard/
-
-│   │   ├── admissions/
-
-│   │   ├── applicants/
-
-│   │   ├── programmes/
-
-│   │   └── users/
-
-│   │
-
-│   ├── student/
-
-│   │   ├── dashboard/
-
-│   │   ├── results/
-
-│   │   └── timetable/
-
-│   │
-
-│   └── lecturer/
-
-│
-
-├── components/
-
-│   ├── layout/
-
-│   ├── forms/
-
-│   ├── admissions/
-
-│   └── ui/
-
-│
-
-├── lib/
-
-│   ├── supabase/
-
-│   ├── auth/
-
-│   ├── admissions/
-
-│   └── validations/
-
-│
-
-├── types/
-
-├── public/
-
-├── supabase/
-
-│   └── migrations/
-
-│
-
-├── middleware.ts
-
-├── package.json
-
-└── README.md
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2beda1ca-5b97-45ab-ac22-48d330a033a1).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+From the repository root, run any static file server, for example:
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+python3 -m http.server 8080
 ```
+
+Then open `http://localhost:8080`.
+
+## Deployment
+
+The repository deploys automatically to GitHub Pages from `main` through [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+
+Expected public URL:
+
+`https://danielchali.github.io/mcscn-nursing-college/`
