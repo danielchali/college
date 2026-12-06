@@ -1,4 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
+import campus from "@/assets/campus-students.jpg";
+import skillsLab from "@/assets/skills-lab.jpg";
+import midwifery from "@/assets/midwifery.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -11,9 +14,9 @@ export const Route = createFileRoute("/")({
 });
 
 const programmes = [
-  { t: "Diploma in Registered Nursing", d: "Three-year programme building clinical skill, patient care and health promotion." },
-  { t: "Diploma in Registered Midwifery", d: "Specialised training in maternal and newborn care, from antenatal to postnatal." },
-  { t: "Certificate in Mental Health Nursing", d: "Focused preparation for compassionate psychiatric and community mental health care." },
+  { t: "Diploma in Nursing", d: "Three-year training in general nursing care, clinical practice and health promotion.", img: skillsLab },
+  { t: "Diploma in Midwifery", d: "Three-year training in safe motherhood, from antenatal care to delivery and newborn care.", img: midwifery },
+  { t: "Diploma in Public Health Nursing", d: "Preparation for community health, disease prevention and primary health care services.", img: campus },
 ];
 const steps = [
   ["Create an account", "Register on the applicant portal with your email."],
@@ -47,32 +50,35 @@ function Index() {
       <section className="bg-primary text-primary-foreground">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:grid-cols-[1.4fr_1fr] md:py-28">
           <div>
-            <p className="mb-4 text-sm uppercase tracking-[0.2em] text-accent">Admissions open</p>
+            <p className="mb-4 text-sm uppercase tracking-[0.2em] text-accent">Chilonga · Muchinga Province · Zambia</p>
             <h1 className="font-display text-4xl leading-tight md:text-6xl">Michael Chilufya Sata College of Nursing</h1>
-            <p className="mt-6 max-w-xl text-lg opacity-90">Shaping skilled, caring nurses and midwives who serve communities with knowledge, integrity and compassion.</p>
+            <p className="mt-6 max-w-xl text-lg opacity-90">A government college of nursing and midwifery on the Great North Road, approved by the Nursing and Midwifery Council of Zambia, training caring professionals for communities across the country.</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#admissions" className="rounded-full bg-accent px-6 py-3 font-medium text-accent-foreground">Start your application</a>
               <a href="#programmes" className="rounded-full border border-primary-foreground/40 px-6 py-3 font-medium">View programmes</a>
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-4 self-end">
-            {[["3", "Programmes"], ["100%", "Clinical placements"], ["Online", "Applications"], ["Care", "At our core"]].map(([n, l]) => (
+          <div className="grid gap-4 self-end">
+            <img src={campus} alt="Nursing students walking on campus" width={1600} height={1008} className="aspect-[16/10] w-full rounded-2xl object-cover" />
+          <div className="grid grid-cols-2 gap-4">
+            {[["3", "Diploma programmes"], ["3 yrs", "Typical training"], ["HEA", "Accredited"], ["NMCZ", "Approved"]].map(([n, l]) => (
               <div key={l} className="rounded-2xl border border-primary-foreground/20 p-5">
                 <div className="font-display text-3xl">{n}</div>
                 <div className="mt-1 text-sm opacity-80">{l}</div>
               </div>
             ))}
           </div>
+          </div>
         </div>
       </section>
 
       <section id="programmes" className="mx-auto max-w-6xl px-5 py-20">
         <h2 className="font-display text-3xl md:text-4xl">Our programmes</h2>
-        <p className="mt-3 max-w-2xl text-muted-foreground">Accredited training combining classroom learning with hands-on hospital experience.</p>
+        <p className="mt-3 max-w-2xl text-muted-foreground">Diploma programmes accredited by the Higher Education Authority, combining classroom learning with hands-on hospital experience.</p>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {programmes.map((p) => (
-            <article key={p.t} className="rounded-2xl border bg-card p-6">
-              <div className="mb-4 h-1 w-10 rounded bg-accent" />
+            <article key={p.t} className="rounded-2xl border bg-card p-4">
+              <img src={p.img} alt={p.t} loading="lazy" width={1200} height={900} className="mb-5 aspect-[4/3] w-full rounded-xl object-cover" />
               <h3 className="font-display text-xl">{p.t}</h3>
               <p className="mt-3 text-sm text-muted-foreground">{p.d}</p>
             </article>
@@ -115,9 +121,9 @@ function Index() {
             <p className="mt-2 text-sm opacity-70">Caring. Competent. Committed.</p>
           </div>
           <div className="text-sm opacity-80">
-            <div className="font-semibold opacity-100">Contact</div>
-            <p className="mt-2">admissions@mcscn.edu.zm</p>
-            <p>+260 000 000 000</p>
+            <div className="font-semibold opacity-100">Find us</div>
+            <p className="mt-2">Great North Road, Chilonga</p>
+            <p>Mpika District, Muchinga Province, Zambia</p>
           </div>
           <div className="text-sm opacity-60 md:text-right">© 2026 MCSCN. All rights reserved.</div>
         </div>
