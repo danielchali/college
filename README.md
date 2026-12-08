@@ -1,27 +1,26 @@
 # MCSCN Nursing College Website
 
-A static landing page for Michael Chilufya Sata College of Nursing and Midwifery in Mpika, Zambia.
+A framework-free static landing page for Michael Chilufya Sata College of Nursing and Midwifery in Mpika, Zambia.
 
-## Stack
-
-The delivered website is intentionally framework-free:
+## Files
 
 - `index.html` — page structure and content
 - `styles.css` — responsive visual system
 - `script.js` — mobile navigation and small progressive enhancements
-- `assets/` — supplied college seal and selected college-page imagery
+- `assets/` — supplied college seal and imagery
+- `favicon.ico` and `robots.txt` — static hosting metadata
 
-There is no runtime server or build step required to serve the website.
+There is no runtime server, package manager, or build step required to serve the website.
 
 ## Local preview
 
-From the repository root, run any static file server, for example:
+From the repository root, run any static file server:
 
 ```sh
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080`.
+Then open <http://localhost:8080>.
 
 ## Deployment
 
@@ -29,4 +28,4 @@ The repository deploys automatically to GitHub Pages from `main` through [`.gith
 
 Expected public URL:
 
-`https://danielchali.github.io/mcscn-nursing-college/`
+<https://danielchali.github.io/college/>
