@@ -34,6 +34,7 @@ const slideNumber = document.querySelector('[data-slide-number]');
 const slideCaption = document.querySelector('[data-slide-caption]');
 const slideLabel = document.querySelector('[data-slide-label]');
 const progressBar = document.querySelector('.hero-progress i');
+const heroNote = document.querySelector('.hero-image-note');
 const slideLabels = ['Nursing programme', 'Midwifery programme', 'Public health nursing', 'Life at MCSCN'];
 const slideCaptions = [
   'Knowledge, discipline and compassion — from the classroom to the community.',
@@ -46,6 +47,10 @@ let timer;
 
 const showSlide = (index) => {
   activeSlide = (index + slides.length) % slides.length;
+  if (heroNote) {
+    heroNote.classList.add('is-changing');
+    window.setTimeout(() => heroNote.classList.remove('is-changing'), 180);
+  }
   slides.forEach((slide, slideIndex) => slide.classList.toggle('is-active', slideIndex === activeSlide));
   slideButtons.forEach((button, buttonIndex) => {
     const selected = buttonIndex === activeSlide;
