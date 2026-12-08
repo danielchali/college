@@ -6,8 +6,8 @@ A framework-free static landing page for Michael Chilufya Sata College of Nursin
 
 - `index.html` — page structure and content
 - `styles.css` — responsive visual system
-- `script.js` — mobile navigation and small progressive enhancements
-- `assets/` — supplied college seal and imagery
+- `script.js` — mobile navigation, sticky header, and rotating hero showcase
+- `assets/` — supplied college seal, campus imagery, and programme photography
 - `favicon.ico` and `robots.txt` — static hosting metadata
 
 There is no runtime server, package manager, or build step required to serve the website.
