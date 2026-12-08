@@ -32,6 +32,9 @@ const slides = [...document.querySelectorAll('[data-slide]')];
 const slideButtons = [...document.querySelectorAll('[data-slide-button]')];
 const slideNumber = document.querySelector('[data-slide-number]');
 const slideCaption = document.querySelector('[data-slide-caption]');
+const slideLabel = document.querySelector('[data-slide-label]');
+const progressBar = document.querySelector('.hero-progress i');
+const slideLabels = ['Nursing programme', 'Midwifery programme', 'Public health nursing', 'Life at MCSCN'];
 const slideCaptions = [
   'Knowledge, discipline and compassion — from the classroom to the community.',
   'Learn the care, confidence and judgement that every family deserves.',
@@ -50,7 +53,9 @@ const showSlide = (index) => {
     button.setAttribute('aria-selected', String(selected));
   });
   if (slideNumber) slideNumber.textContent = String(activeSlide + 1).padStart(2, '0');
+  if (slideLabel) slideLabel.textContent = slideLabels[activeSlide];
   if (slideCaption) slideCaption.textContent = slideCaptions[activeSlide];
+  if (progressBar) progressBar.style.setProperty('--progress-duration', '5200ms');
 };
 
 const restartCarousel = () => {
