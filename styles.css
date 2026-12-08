@@ -23,3 +23,5 @@
 .hero-wash{display:none}.hero-grid{z-index:1}.hero-image-frame{background:#123c57;isolation:isolate;overflow:hidden;z-index:0}.hero-image-frame::after{background:linear-gradient(90deg,rgba(4,25,42,.82) 0%,rgba(4,25,42,.48) 42%,rgba(4,25,42,.08) 82%),linear-gradient(180deg,rgba(4,25,42,.04) 40%,rgba(4,25,42,.7) 100%);content:"";inset:0;pointer-events:none;position:absolute;z-index:3}.hero-slide{z-index:0}.hero-slide.is-active{z-index:1}.hero-slide::after{z-index:2}
 /* Absolute hero layers must retain the full section height */
 .hero-visual{bottom:auto!important;height:100%!important;left:0!important;right:0!important;top:0!important}.hero-image-frame{bottom:auto!important;height:100%!important;left:0!important;right:0!important;top:0!important}
+/* Extend the photo layer beyond the centered content column to the full viewport */
+.hero-visual{left:50%!important;right:auto!important;transform:translateX(-50%);width:100vw!important}
