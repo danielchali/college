@@ -26,3 +26,7 @@
 /* Extend the photo layer beyond the centered content column to the full viewport */
 .hero-visual{left:50%!important;right:auto!important;transform:translateX(-50%);width:100vw!important}
 @media(max-width:620px){.hero-image-note{left:18px;width:calc(100% - 18px)}}
+/* Fit the hero exactly beneath the utility bar and site header */
+.hero-section{height:calc(100dvh - 127px)!important;min-height:0!important}
+.hero-grid{height:100%!important;min-height:100%!important}
+@media(max-width:620px){.hero-section{height:calc(100dvh - 111px)!important;min-height:0!important}.hero-grid{height:100%!important;min-height:100%!important}}
