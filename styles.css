@@ -25,3 +25,4 @@
 .hero-visual{bottom:auto!important;height:100%!important;left:0!important;right:0!important;top:0!important}.hero-image-frame{bottom:auto!important;height:100%!important;left:0!important;right:0!important;top:0!important}
 /* Extend the photo layer beyond the centered content column to the full viewport */
 .hero-visual{left:50%!important;right:auto!important;transform:translateX(-50%);width:100vw!important}
+@media(max-width:620px){.hero-image-note{left:18px;width:calc(100% - 18px)}}
