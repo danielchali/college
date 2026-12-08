@@ -35,7 +35,16 @@ const slideCaption = document.querySelector('[data-slide-caption]');
 const slideLabel = document.querySelector('[data-slide-label]');
 const progressBar = document.querySelector('.hero-progress i');
 const heroNote = document.querySelector('.hero-image-note');
+const heroKicker = document.querySelector('[data-hero-kicker]');
+const heroTitle = document.querySelector('[data-hero-title]');
+const heroDescription = document.querySelector('[data-hero-description]');
 const slideLabels = ['Nursing programme', 'Midwifery programme', 'Public health nursing', 'Life at MCSCN'];
+const heroDetails = [
+  { kicker: 'Diploma in Nursing', title: 'Learn to lead with <em>care.</em>', description: 'A strong foundation in clinical care, health promotion and the professional practice of nursing.' },
+  { kicker: 'Diploma in Midwifery', title: 'Support every <em>new beginning.</em>', description: 'Focused preparation for safe motherhood, newborn care and respectful support for every family.' },
+  { kicker: 'Diploma in Public Health Nursing', title: 'Strengthen health at <em>community level.</em>', description: 'Training for nurses who want to strengthen prevention, education and primary care in communities.' },
+  { kicker: 'Life at MCSCN', title: 'Grow in a place built for <em>service.</em>', description: 'A connected learning environment where knowledge stays close to people, place and public service.' },
+];
 const slideCaptions = [
   'Knowledge, discipline and compassion — from the classroom to the community.',
   'Learn the care, confidence and judgement that every family deserves.',
@@ -58,6 +67,10 @@ const showSlide = (index) => {
     button.setAttribute('aria-selected', String(selected));
   });
   if (slideNumber) slideNumber.textContent = String(activeSlide + 1).padStart(2, '0');
+  const detail = heroDetails[activeSlide];
+  if (heroKicker) heroKicker.textContent = detail.kicker;
+  if (heroTitle) heroTitle.innerHTML = detail.title;
+  if (heroDescription) heroDescription.textContent = detail.description;
   if (slideLabel) slideLabel.textContent = slideLabels[activeSlide];
   if (slideCaption) slideCaption.textContent = slideCaptions[activeSlide];
   if (progressBar) progressBar.style.setProperty('--progress-duration', '5200ms');
