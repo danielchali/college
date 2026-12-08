@@ -38,12 +38,13 @@ const heroNote = document.querySelector('.hero-image-note');
 const heroKicker = document.querySelector('[data-hero-kicker]');
 const heroTitle = document.querySelector('[data-hero-title]');
 const heroDescription = document.querySelector('[data-hero-description]');
-const slideLabels = ['Nursing programme', 'Midwifery programme', 'Public health nursing', 'Life at MCSCN'];
+const slideLabels = ['Nursing programme', 'Midwifery programme', 'Public health nursing', 'Life at MCSCN', 'College identity'];
 const heroDetails = [
   { kicker: 'Diploma in Nursing', title: 'Learn to lead with <em>care.</em>', description: 'A strong foundation in clinical care, health promotion and the professional practice of nursing.' },
   { kicker: 'Diploma in Midwifery', title: 'Support every <em>new beginning.</em>', description: 'Focused preparation for safe motherhood, newborn care and respectful support for every family.' },
   { kicker: 'Diploma in Public Health Nursing', title: 'Strengthen health at <em>community level.</em>', description: 'Training for nurses who want to strengthen prevention, education and primary care in communities.' },
   { kicker: 'Life at MCSCN', title: 'Grow in a place built for <em>service.</em>', description: 'A connected learning environment where knowledge stays close to people, place and public service.' },
+  { kicker: 'Michael Chilufya Sata College', title: 'A place to learn with <em>purpose.</em>', description: 'A college of nursing and midwifery preparing students for thoughtful, capable professional practice.' },
 ];
 const slideCaptions = [
   'Knowledge, discipline and compassion — from the classroom to the community.',
