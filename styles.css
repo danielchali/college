@@ -38,3 +38,8 @@ body{
 .page-content{background:transparent}
 .page-panel{background:rgba(255,255,255,.84)}
 .faq-list{background:rgba(255,255,255,.78)}
+
+
+/* Homepage hero carousel */
+.hero-title-lead{color:var(--navy)!important}.hero-title-accent{color:var(--cyan)!important}.hero-carousel{isolation:isolate}.hero-art-main img,.hero-art-card img,.zaou-hero-copy h1,.zaou-hero-copy>[data-hero-description]{transition:opacity .32s ease,transform .32s ease}.hero-carousel.is-changing .hero-art-main img,.hero-carousel.is-changing .hero-art-card img,.zaou-hero-copy.is-changing h1,.zaou-hero-copy.is-changing>[data-hero-description]{opacity:0;transform:translateY(8px)}.hero-slide-controls{bottom:22px;display:flex;gap:8px;position:absolute;right:20px;z-index:4}.hero-slide-controls button{background:rgba(255,255,255,.72);border:1px solid rgba(0,26,51,.18);border-radius:50%;cursor:pointer;height:10px;padding:0;transition:background .2s,transform .2s,width .2s;width:10px}.hero-slide-controls button:hover{background:#fff;transform:scale(1.15)}.hero-slide-controls button[aria-current="true"]{background:var(--orange);border-color:var(--orange);border-radius:7px;width:27px}.hero-slide-controls button:focus-visible{box-shadow:0 0 0 3px rgba(0,168,225,.3);outline:0}@media(max-width:620px){.hero-slide-controls{bottom:13px;right:12px}}
+@media(prefers-reduced-motion:reduce){.hero-art-main img,.hero-art-card img,.zaou-hero-copy h1,.zaou-hero-copy>[data-hero-description]{transition:none}}
