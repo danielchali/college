@@ -1,22 +1,24 @@
 # MCSCN Nursing College Website
 
-A framework-free static landing page for Michael Chilufya Sata College of Nursing and Midwifery in Mpika, Zambia.
+A framework-free static website for Michael Chilufya Sata College of Nursing and Midwifery in Mpika, Zambia.
 
-## Files
+## Pages
 
-- `index.html` — page structure and content
-- `styles.css` — responsive visual system
-- `script.js` — mobile navigation, sticky header, and rotating hero showcase
+- `index.html` — homepage and college overview
+- `programs.html` — nursing, midwifery, and public health programme details
+- `admissions.html` — admissions journey and application guidance
+- `contact.html` — contact information and enquiry form
+- `styles.css` — shared responsive visual system, including the SchoolPortal-inspired geometric background pattern
+- `script.js` — mobile navigation, sticky header, and scroll reveal animation
 - `assets/` — supplied college seal, campus imagery, and programme photography
-- `favicon.ico` and `robots.txt` — static hosting metadata
 
-There is no runtime server, package manager, or build step required to serve the website.
+The site uses the college’s navy, cyan, and orange brand layer together with the SchoolPortal theme language: Inter and Plus Jakarta Sans typography, soft white surfaces, restrained borders, calm layered shadows, rounded cards, and a fixed low-contrast geometric background.
 
 ## Local preview
 
 From the repository root, run any static file server:
 
-```sh
+```bash
 python3 -m http.server 8080
 ```
 
